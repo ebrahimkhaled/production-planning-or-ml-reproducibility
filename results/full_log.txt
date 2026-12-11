@@ -1,0 +1,1077 @@
+labels rep0 small loose low: 1000 to do
+  50/1000  4s
+  100/1000  5s
+  150/1000  6s
+  200/1000  7s
+  250/1000  8s
+  300/1000  9s
+  350/1000  11s
+  400/1000  12s
+  450/1000  13s
+  500/1000  14s
+  550/1000  15s
+  600/1000  16s
+  650/1000  17s
+  700/1000  18s
+  750/1000  20s
+  800/1000  21s
+  850/1000  22s
+  900/1000  23s
+  950/1000  24s
+  1000/1000  26s
+labels rep0 small loose high: 1000 to do
+  50/1000  3s
+  100/1000  4s
+  150/1000  5s
+  200/1000  6s
+  250/1000  7s
+  300/1000  8s
+  350/1000  10s
+  400/1000  11s
+  450/1000  11s
+  500/1000  12s
+  550/1000  13s
+  600/1000  14s
+  650/1000  15s
+  700/1000  17s
+  750/1000  18s
+  800/1000  19s
+  850/1000  20s
+  900/1000  21s
+  950/1000  23s
+  1000/1000  24s
+labels rep0 small tight low: 1000 to do
+  50/1000  4s
+  100/1000  5s
+  150/1000  7s
+  200/1000  9s
+  250/1000  10s
+  300/1000  12s
+  350/1000  14s
+  400/1000  15s
+  450/1000  17s
+  500/1000  19s
+  550/1000  21s
+  600/1000  22s
+  650/1000  24s
+  700/1000  26s
+  750/1000  28s
+  800/1000  29s
+  850/1000  32s
+  900/1000  33s
+  950/1000  35s
+  1000/1000  37s
+labels rep0 small tight high: 1000 to do
+  50/1000  4s
+  100/1000  6s
+  150/1000  7s
+  200/1000  9s
+  250/1000  10s
+  300/1000  12s
+  350/1000  13s
+  400/1000  15s
+  450/1000  17s
+  500/1000  18s
+  550/1000  20s
+  600/1000  21s
+  650/1000  22s
+  700/1000  24s
+  750/1000  26s
+  800/1000  27s
+  850/1000  29s
+  900/1000  30s
+  950/1000  32s
+  1000/1000  34s
+labels rep0 medium loose low: 1000 to do
+  50/1000  6s
+  100/1000  11s
+  150/1000  15s
+  200/1000  19s
+  250/1000  22s
+  300/1000  26s
+  350/1000  30s
+  400/1000  34s
+  450/1000  38s
+  500/1000  42s
+  550/1000  48s
+  600/1000  53s
+  650/1000  58s
+  700/1000  63s
+  750/1000  69s
+  800/1000  75s
+  850/1000  81s
+  900/1000  86s
+  950/1000  90s
+  1000/1000  97s
+labels rep0 medium loose high: 1000 to do
+  50/1000  6s
+  100/1000  10s
+  150/1000  14s
+  200/1000  18s
+  250/1000  21s
+  300/1000  25s
+  350/1000  30s
+  400/1000  34s
+  450/1000  38s
+  500/1000  43s
+  550/1000  47s
+  600/1000  50s
+  650/1000  54s
+  700/1000  59s
+  750/1000  65s
+  800/1000  70s
+  850/1000  74s
+  900/1000  79s
+  950/1000  83s
+  1000/1000  88s
+labels rep0 medium tight low: 1000 to do
+  50/1000  41s
+  100/1000  72s
+  150/1000  105s
+  200/1000  134s
+  250/1000  168s
+  300/1000  203s
+  350/1000  239s
+  400/1000  271s
+  450/1000  303s
+  500/1000  339s
+  550/1000  377s
+  600/1000  413s
+  650/1000  450s
+  700/1000  487s
+  750/1000  524s
+  800/1000  560s
+  850/1000  603s
+  900/1000  638s
+  950/1000  669s
+  1000/1000  719s
+labels rep0 medium tight high: 1000 to do
+  50/1000  27s
+  100/1000  58s
+  150/1000  85s
+  200/1000  112s
+  250/1000  142s
+  300/1000  170s
+  350/1000  200s
+  400/1000  223s
+  450/1000  252s
+  500/1000  276s
+  550/1000  304s
+  600/1000  327s
+  650/1000  351s
+  700/1000  377s
+  750/1000  401s
+  800/1000  427s
+  850/1000  448s
+  900/1000  477s
+  950/1000  503s
+  1000/1000  539s
+labels rep0 large loose low: 1000 to do
+  50/1000  45s
+  100/1000  83s
+  150/1000  121s
+  200/1000  158s
+  250/1000  197s
+  300/1000  235s
+  350/1000  276s
+  400/1000  311s
+  450/1000  350s
+  500/1000  387s
+  550/1000  425s
+  600/1000  462s
+  650/1000  499s
+  700/1000  539s
+  750/1000  576s
+  800/1000  615s
+  850/1000  655s
+  900/1000  695s
+  950/1000  733s
+  1000/1000  771s
+labels rep0 large loose high: 1000 to do
+  50/1000  38s
+  100/1000  72s
+  150/1000  103s
+  200/1000  134s
+  250/1000  166s
+  300/1000  199s
+  350/1000  230s
+  400/1000  262s
+  450/1000  293s
+  500/1000  325s
+  550/1000  357s
+  600/1000  388s
+  650/1000  419s
+  700/1000  448s
+HighsMemoryAllocation::okResize fails with bad allocation
+  750/1000  469s
+  800/1000  500s
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\multiprocessing\pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "<repository>\code\simulate.py", line 138, in __call__
+    return self.fn(task)
+           ~~~~~~~^^^^^^
+  File "<repository>\code\simulate.py", line 58, in work_label
+    r = solve_plan(inst, time_limit=TIME_LIMIT, mip_gap=MIP_GAP)
+  File "<repository>\code\optimizers.py", line 92, in solve_plan
+    from scipy.sparse import csc_matrix
+  File "<site-packages>\scipy\sparse\__init__.py", line 315, in <module>
+    from . import csgraph
+  File "<site-packages>\scipy\sparse\csgraph\__init__.py", line 187, in <module>
+    from ._laplacian import laplacian
+  File "<site-packages>\scipy\sparse\csgraph\_laplacian.py", line 7, in <module>
+    from scipy.sparse.linalg import LinearOperator
+  File "<site-packages>\scipy\sparse\linalg\__init__.py", line 131, in <module>
+    from ._isolve import *
+  File "<site-packages>\scipy\sparse\linalg\_isolve\__init__.py", line 4, in <module>
+    from .iterative import *
+  File "<site-packages>\scipy\sparse\linalg\_isolve\iterative.py", line 5, in <module>
+    from scipy.linalg import get_lapack_funcs
+  File "<site-packages>\scipy\linalg\__init__.py", line 203, in <module>
+    from ._misc import *
+  File "<site-packages>\scipy\linalg\_misc.py", line 4, in <module>
+    from .lapack import get_lapack_funcs
+  File "<site-packages>\scipy\linalg\lapack.py", line 850, in <module>
+    from scipy.linalg import _flapack
+ImportError: DLL load failed while importing _flapack: The paging file is too small for this operation to complete.
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<repository>\code\simulate.py", line 223, in <module>
+    stage_labels(rep, cfg, out, a.workers)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repository>\code\simulate.py", line 166, in stage_labels
+    run_pool(tasks, work_label, w, workers)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repository>\code\simulate.py", line 148, in run_pool
+    for k, res in enumerate(pool.imap_unordered(_safe(fn), tasks, chunksize=1), 1):
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\multiprocessing\pool.py", line 873, in next
+    raise value
+ImportError: DLL load failed while importing _flapack: The paging file is too small for this operation to complete.
+labels rep0 small loose low: 0 to do
+labels rep0 small loose high: 0 to do
+labels rep0 small tight low: 0 to do
+labels rep0 small tight high: 0 to do
+labels rep0 medium loose low: 0 to do
+labels rep0 medium loose high: 0 to do
+labels rep0 medium tight low: 0 to do
+labels rep0 medium tight high: 0 to do
+labels rep0 large loose low: 0 to do
+labels rep0 large loose high: 216 to do
+  50/216  37s
+  100/216  65s
+  150/216  93s
+  200/216  122s
+  216/216  129s
+labels rep0 large tight low: 1000 to do
+  50/1000  39s
+  100/1000  68s
+  150/1000  102s
+  200/1000  130s
+  250/1000  164s
+  300/1000  192s
+  350/1000  224s
+  400/1000  253s
+  450/1000  282s
+  500/1000  314s
+  550/1000  343s
+  600/1000  374s
+  650/1000  406s
+  700/1000  444s
+  750/1000  476s
+  800/1000  511s
+  850/1000  549s
+  900/1000  583s
+  950/1000  618s
+  1000/1000  655s
+labels rep0 large tight high: 1000 to do
+  50/1000  33s
+  100/1000  62s
+  150/1000  92s
+  200/1000  123s
+  250/1000  154s
+  300/1000  183s
+  350/1000  215s
+  400/1000  245s
+  450/1000  275s
+  500/1000  303s
+  550/1000  333s
+  600/1000  364s
+  650/1000  396s
+  700/1000  422s
+  750/1000  450s
+  800/1000  481s
+  850/1000  512s
+  900/1000  542s
+  950/1000  573s
+  1000/1000  611s
+test rep0 small loose low: 200 to do
+  50/200  4s
+  100/200  8s
+  150/200  11s
+  200/200  14s
+test rep0 small loose high: 200 to do
+  50/200  5s
+  100/200  8s
+  150/200  11s
+  200/200  16s
+test rep0 small tight low: 200 to do
+  50/200  5s
+  100/200  9s
+  150/200  13s
+  200/200  17s
+test rep0 small tight high: 200 to do
+  50/200  5s
+  100/200  9s
+  150/200  13s
+  200/200  16s
+test rep0 medium loose low: 200 to do
+  50/200  47s
+  100/200  92s
+  150/200  135s
+  200/200  186s
+test rep0 medium loose high: 200 to do
+  50/200  41s
+  100/200  80s
+  150/200  121s
+  200/200  176s
+test rep0 medium tight low: 200 to do
+  50/200  109s
+  100/200  210s
+  150/200  305s
+  200/200  406s
+test rep0 medium tight high: 200 to do
+  50/200  102s
+  100/200  185s
+  150/200  278s
+  200/200  372s
+test rep0 large loose low: 200 to do
+  50/200  118s
+  100/200  213s
+  150/200  312s
+  200/200  411s
+test rep0 large loose high: 200 to do
+  50/200  116s
+  100/200  211s
+  150/200  301s
+  200/200  392s
+test rep0 large tight low: 200 to do
+  50/200  121s
+  100/200  221s
+  150/200  321s
+  200/200  423s
+test rep0 large tight high: 200 to do
+  50/200  111s
+  100/200  201s
+  150/200  295s
+  200/200  394s
+ml rep0: 72 training jobs to do
+  50/72  144s
+  72/72  475s
+labels rep1 small loose low: 1000 to do
+  50/1000  2s
+  100/1000  4s
+  150/1000  6s
+  200/1000  8s
+  250/1000  9s
+  300/1000  10s
+  350/1000  11s
+  400/1000  12s
+  450/1000  13s
+  500/1000  14s
+  550/1000  15s
+  600/1000  17s
+  650/1000  17s
+  700/1000  19s
+  750/1000  20s
+  800/1000  21s
+  850/1000  22s
+  900/1000  24s
+  950/1000  25s
+  1000/1000  26s
+labels rep1 small loose high: 1000 to do
+  50/1000  2s
+  100/1000  3s
+  150/1000  4s
+  200/1000  5s
+  250/1000  6s
+  300/1000  7s
+  350/1000  8s
+  400/1000  10s
+  450/1000  11s
+  500/1000  12s
+  550/1000  12s
+  600/1000  13s
+  650/1000  15s
+  700/1000  16s
+  750/1000  17s
+  800/1000  18s
+  850/1000  19s
+  900/1000  20s
+  950/1000  21s
+  1000/1000  22s
+labels rep1 small tight low: 1000 to do
+  50/1000  3s
+  100/1000  4s
+  150/1000  6s
+  200/1000  8s
+  250/1000  9s
+  300/1000  11s
+  350/1000  13s
+  400/1000  15s
+  450/1000  16s
+  500/1000  18s
+  550/1000  20s
+  600/1000  21s
+  650/1000  23s
+  700/1000  24s
+  750/1000  26s
+  800/1000  28s
+  850/1000  30s
+  900/1000  32s
+  950/1000  34s
+  1000/1000  35s
+labels rep1 small tight high: 1000 to do
+  50/1000  2s
+  100/1000  4s
+  150/1000  5s
+  200/1000  7s
+  250/1000  8s
+  300/1000  10s
+  350/1000  11s
+  400/1000  13s
+  450/1000  14s
+  500/1000  16s
+  550/1000  17s
+  600/1000  19s
+  650/1000  20s
+  700/1000  22s
+  750/1000  23s
+  800/1000  25s
+  850/1000  27s
+  900/1000  28s
+  950/1000  30s
+  1000/1000  32s
+labels rep1 medium loose low: 1000 to do
+  50/1000  5s
+  100/1000  9s
+  150/1000  13s
+  200/1000  16s
+  250/1000  20s
+  300/1000  24s
+  350/1000  28s
+  400/1000  33s
+  450/1000  37s
+  500/1000  42s
+  550/1000  47s
+  600/1000  52s
+  650/1000  57s
+  700/1000  63s
+  750/1000  68s
+  800/1000  74s
+  850/1000  80s
+  900/1000  86s
+  950/1000  93s
+  1000/1000  99s
+labels rep1 medium loose high: 1000 to do
+  50/1000  6s
+  100/1000  10s
+  150/1000  14s
+  200/1000  18s
+  250/1000  22s
+  300/1000  27s
+  350/1000  30s
+  400/1000  34s
+  450/1000  38s
+  500/1000  43s
+  550/1000  46s
+  600/1000  51s
+  650/1000  55s
+  700/1000  59s
+  750/1000  62s
+  800/1000  66s
+  850/1000  69s
+  900/1000  72s
+  950/1000  76s
+  1000/1000  82s
+labels rep1 medium tight low: 1000 to do
+  50/1000  39s
+  100/1000  78s
+  150/1000  103s
+  200/1000  139s
+  250/1000  171s
+  300/1000  213s
+  350/1000  255s
+  400/1000  286s
+  450/1000  321s
+  500/1000  358s
+  550/1000  390s
+  600/1000  423s
+  650/1000  459s
+  700/1000  493s
+  750/1000  528s
+  800/1000  566s
+  850/1000  600s
+  900/1000  640s
+  950/1000  675s
+  1000/1000  716s
+labels rep1 medium tight high: 1000 to do
+  50/1000  31s
+  100/1000  58s
+  150/1000  80s
+  200/1000  110s
+  250/1000  142s
+  300/1000  162s
+  350/1000  190s
+  400/1000  225s
+  450/1000  252s
+  500/1000  281s
+  550/1000  305s
+  600/1000  327s
+  650/1000  354s
+  700/1000  384s
+  750/1000  413s
+  800/1000  443s
+  850/1000  471s
+  900/1000  503s
+  950/1000  534s
+  1000/1000  572s
+labels rep1 large loose low: 1000 to do
+  50/1000  58s
+  100/1000  109s
+  150/1000  157s
+  200/1000  206s
+  250/1000  260s
+  300/1000  308s
+  350/1000  357s
+  400/1000  404s
+  450/1000  453s
+  500/1000  500s
+  550/1000  553s
+  600/1000  600s
+  650/1000  652s
+  700/1000  699s
+  750/1000  746s
+  800/1000  794s
+  850/1000  845s
+  900/1000  894s
+  950/1000  944s
+  1000/1000  989s
+labels rep1 large loose high: 1000 to do
+  50/1000  45s
+  100/1000  79s
+  150/1000  117s
+  200/1000  152s
+  250/1000  191s
+  300/1000  228s
+  350/1000  263s
+  400/1000  298s
+  450/1000  333s
+  500/1000  370s
+  550/1000  408s
+  600/1000  445s
+  650/1000  483s
+  700/1000  519s
+  750/1000  558s
+  800/1000  595s
+  850/1000  632s
+  900/1000  668s
+  950/1000  705s
+  1000/1000  739s
+labels rep1 large tight low: 1000 to do
+  50/1000  42s
+  100/1000  79s
+  150/1000  117s
+  200/1000  154s
+  250/1000  197s
+  300/1000  235s
+  350/1000  275s
+  400/1000  314s
+  450/1000  353s
+  500/1000  395s
+  550/1000  438s
+  600/1000  478s
+  650/1000  523s
+  700/1000  564s
+  750/1000  607s
+  800/1000  647s
+  850/1000  694s
+  900/1000  736s
+  950/1000  778s
+  1000/1000  822s
+labels rep1 large tight high: 1000 to do
+  50/1000  44s
+  100/1000  81s
+  150/1000  117s
+  200/1000  154s
+  250/1000  188s
+  300/1000  223s
+  350/1000  261s
+  400/1000  294s
+  450/1000  331s
+  500/1000  368s
+  550/1000  402s
+  600/1000  442s
+  650/1000  478s
+  700/1000  515s
+  750/1000  553s
+  800/1000  588s
+  850/1000  626s
+  900/1000  664s
+  950/1000  700s
+  1000/1000  742s
+test rep1 small loose low: 200 to do
+  50/200  6s
+  100/200  11s
+  150/200  15s
+  200/200  21s
+test rep1 small loose high: 200 to do
+  50/200  7s
+  100/200  11s
+  150/200  15s
+  200/200  20s
+test rep1 small tight low: 200 to do
+  50/200  7s
+  100/200  12s
+  150/200  17s
+  200/200  22s
+test rep1 small tight high: 200 to do
+  50/200  7s
+  100/200  12s
+  150/200  17s
+  200/200  22s
+test rep1 medium loose low: 200 to do
+  50/200  57s
+  100/200  110s
+  150/200  163s
+  200/200  221s
+test rep1 medium loose high: 200 to do
+  50/200  47s
+  100/200  86s
+  150/200  134s
+  200/200  191s
+test rep1 medium tight low: 200 to do
+  50/200  115s
+  100/200  217s
+  150/200  310s
+  200/200  430s
+test rep1 medium tight high: 200 to do
+  50/200  100s
+  100/200  195s
+  150/200  284s
+  200/200  384s
+test rep1 large loose low: 200 to do
+  50/200  124s
+  100/200  230s
+  150/200  332s
+  200/200  435s
+test rep1 large loose high: 200 to do
+  50/200  123s
+  100/200  214s
+  150/200  303s
+  200/200  397s
+test rep1 large tight low: 200 to do
+  50/200  116s
+  100/200  214s
+  150/200  310s
+  200/200  410s
+test rep1 large tight high: 200 to do
+  50/200  110s
+  100/200  209s
+  150/200  310s
+  200/200  417s
+ml rep1: 72 training jobs to do
+  50/72  541s
+  72/72  2197s
+labels rep2 small loose low: 1000 to do
+  50/1000  2s
+  100/1000  3s
+  150/1000  5s
+  200/1000  6s
+  250/1000  7s
+  300/1000  8s
+  350/1000  9s
+  400/1000  11s
+  450/1000  12s
+  500/1000  14s
+  550/1000  15s
+  600/1000  16s
+  650/1000  17s
+  700/1000  19s
+  750/1000  20s
+  800/1000  22s
+  850/1000  23s
+  900/1000  25s
+  950/1000  26s
+  1000/1000  28s
+labels rep2 small loose high: 1000 to do
+  50/1000  2s
+  100/1000  3s
+  150/1000  4s
+  200/1000  5s
+  250/1000  7s
+  300/1000  8s
+  350/1000  9s
+  400/1000  10s
+  450/1000  12s
+  500/1000  13s
+  550/1000  14s
+  600/1000  16s
+  650/1000  17s
+  700/1000  19s
+  750/1000  20s
+  800/1000  21s
+  850/1000  23s
+  900/1000  24s
+  950/1000  25s
+  1000/1000  27s
+labels rep2 small tight low: 1000 to do
+  50/1000  3s
+  100/1000  4s
+  150/1000  6s
+  200/1000  8s
+  250/1000  10s
+  300/1000  12s
+  350/1000  14s
+  400/1000  16s
+  450/1000  17s
+  500/1000  20s
+  550/1000  21s
+  600/1000  23s
+  650/1000  25s
+  700/1000  27s
+  750/1000  29s
+  800/1000  31s
+  850/1000  33s
+  900/1000  35s
+  950/1000  36s
+  1000/1000  39s
+labels rep2 small tight high: 1000 to do
+  50/1000  3s
+  100/1000  5s
+  150/1000  7s
+  200/1000  8s
+  250/1000  10s
+  300/1000  12s
+  350/1000  14s
+  400/1000  16s
+  450/1000  17s
+  500/1000  19s
+  550/1000  21s
+  600/1000  22s
+  650/1000  24s
+  700/1000  26s
+  750/1000  28s
+  800/1000  29s
+  850/1000  31s
+  900/1000  33s
+  950/1000  35s
+  1000/1000  38s
+labels rep2 medium loose low: 1000 to do
+  50/1000  5s
+  100/1000  9s
+  150/1000  13s
+  200/1000  18s
+  250/1000  22s
+  300/1000  27s
+  350/1000  33s
+  400/1000  38s
+  450/1000  44s
+  500/1000  48s
+  550/1000  53s
+  600/1000  57s
+  650/1000  62s
+  700/1000  67s
+  750/1000  72s
+  800/1000  77s
+  850/1000  81s
+  900/1000  86s
+  950/1000  91s
+  1000/1000  98s
+labels rep2 medium loose high: 1000 to do
+  50/1000  5s
+  100/1000  9s
+  150/1000  13s
+  200/1000  18s
+  250/1000  22s
+  300/1000  25s
+  350/1000  28s
+  400/1000  32s
+  450/1000  35s
+  500/1000  38s
+  550/1000  42s
+  600/1000  45s
+  650/1000  48s
+  700/1000  52s
+  750/1000  55s
+  800/1000  59s
+  850/1000  63s
+  900/1000  66s
+  950/1000  70s
+  1000/1000  75s
+labels rep2 medium tight low: 1000 to do
+  50/1000  33s
+  100/1000  70s
+  150/1000  99s
+  200/1000  138s
+  250/1000  169s
+  300/1000  210s
+  350/1000  237s
+  400/1000  270s
+  450/1000  304s
+  500/1000  340s
+  550/1000  377s
+  600/1000  408s
+  650/1000  441s
+  700/1000  473s
+  750/1000  504s
+  800/1000  538s
+  850/1000  567s
+  900/1000  597s
+  950/1000  635s
+  1000/1000  671s
+labels rep2 medium tight high: 1000 to do
+  50/1000  27s
+  100/1000  51s
+  150/1000  80s
+  200/1000  101s
+  250/1000  125s
+  300/1000  144s
+  350/1000  168s
+  400/1000  195s
+  450/1000  223s
+  500/1000  247s
+  550/1000  271s
+  600/1000  293s
+  650/1000  316s
+  700/1000  340s
+  750/1000  366s
+  800/1000  391s
+  850/1000  417s
+  900/1000  439s
+  950/1000  465s
+  1000/1000  501s
+labels rep2 large loose low: 1000 to do
+  50/1000  42s
+  100/1000  76s
+  150/1000  113s
+  200/1000  147s
+  250/1000  182s
+  300/1000  218s
+  350/1000  257s
+  400/1000  291s
+  450/1000  327s
+  500/1000  361s
+  550/1000  394s
+  600/1000  428s
+  650/1000  465s
+  700/1000  501s
+  750/1000  536s
+  800/1000  570s
+  850/1000  606s
+  900/1000  642s
+  950/1000  679s
+  1000/1000  713s
+labels rep2 large loose high: 1000 to do
+  50/1000  34s
+  100/1000  63s
+  150/1000  90s
+labels rep2 small loose low: 0 to do
+labels rep2 small loose high: 0 to do
+labels rep2 small tight low: 0 to do
+labels rep2 small tight high: 0 to do
+labels rep2 medium loose low: 0 to do
+labels rep2 medium loose high: 0 to do
+labels rep2 medium tight low: 0 to do
+labels rep2 medium tight high: 0 to do
+labels rep2 large loose low: 0 to do
+labels rep2 large loose high: 848 to do
+  50/848  37s
+  100/848  64s
+  150/848  94s
+  200/848  125s
+  250/848  155s
+  300/848  182s
+  350/848  214s
+  400/848  244s
+  450/848  273s
+  500/848  302s
+  550/848  333s
+  600/848  363s
+  650/848  393s
+  700/848  422s
+  750/848  453s
+  800/848  485s
+  848/848  512s
+labels rep2 large tight low: 1000 to do
+  50/1000  32s
+  100/1000  68s
+  150/1000  104s
+  200/1000  136s
+  250/1000  170s
+  300/1000  203s
+  350/1000  231s
+  400/1000  261s
+  450/1000  296s
+  500/1000  324s
+  550/1000  355s
+  600/1000  382s
+  650/1000  415s
+  700/1000  446s
+  750/1000  474s
+  800/1000  507s
+  850/1000  546s
+  900/1000  577s
+  950/1000  609s
+  1000/1000  644s
+labels rep2 large tight high: 1000 to do
+  50/1000  32s
+  100/1000  62s
+  150/1000  88s
+  200/1000  115s
+  250/1000  142s
+  300/1000  170s
+  350/1000  199s
+  400/1000  227s
+  450/1000  254s
+  500/1000  284s
+  550/1000  314s
+  600/1000  341s
+  650/1000  367s
+  700/1000  394s
+  750/1000  423s
+  800/1000  452s
+  850/1000  482s
+  900/1000  511s
+  950/1000  540s
+  1000/1000  578s
+test rep2 small loose low: 200 to do
+  50/200  4s
+  100/200  7s
+  150/200  11s
+  200/200  14s
+test rep2 small loose high: 200 to do
+  50/200  4s
+  100/200  6s
+  150/200  9s
+  200/200  12s
+test rep2 small tight low: 200 to do
+  50/200  5s
+  100/200  8s
+  150/200  12s
+  200/200  16s
+test rep2 small tight high: 200 to do
+  50/200  4s
+  100/200  8s
+  150/200  11s
+  200/200  15s
+test rep2 medium loose low: 200 to do
+  50/200  48s
+  100/200  89s
+  150/200  127s
+  200/200  187s
+test rep2 medium loose high: 200 to do
+  50/200  37s
+  100/200  70s
+  150/200  108s
+  200/200  142s
+test rep2 medium tight low: 200 to do
+  50/200  121s
+  100/200  222s
+  150/200  313s
+  200/200  414s
+test rep2 medium tight high: 200 to do
+  50/200  106s
+  100/200  190s
+  150/200  269s
+  200/200  360s
+test rep2 large loose low: 200 to do
+  50/200  119s
+  100/200  214s
+  150/200  307s
+  200/200  399s
+test rep2 large loose high: 200 to do
+  50/200  114s
+  100/200  202s
+  150/200  289s
+  200/200  384s
+test rep2 large tight low: 200 to do
+  50/200  116s
+  100/200  210s
+  150/200  303s
+  200/200  408s
+test rep2 large tight high: 200 to do
+  50/200  108s
+  100/200  192s
+  150/200  289s
+  200/200  375s
+ml rep2: 72 training jobs to do
+  50/72  372s
+  72/72  1824s
+extra rep2 small loose low: 200 to do
+  50/200  4s
+  100/200  6s
+  150/200  9s
+  200/200  12s
+extra rep2 small loose high: 200 to do
+  50/200  3s
+  100/200  5s
+  150/200  7s
+  200/200  9s
+extra rep2 small tight low: 200 to do
+  50/200  4s
+  100/200  7s
+  150/200  10s
+  200/200  13s
+extra rep2 small tight high: 200 to do
+  50/200  4s
+  100/200  7s
+  150/200  9s
+  200/200  12s
+extra rep2 medium loose low: 200 to do
+  50/200  9s
+  100/200  17s
+  150/200  24s
+  200/200  44s
+extra rep2 medium loose high: 200 to do
+  50/200  8s
+  100/200  14s
+  150/200  21s
+  200/200  30s
+extra rep2 medium tight low: 200 to do
+  50/200  44s
+  100/200  78s
+  150/200  115s
+  200/200  166s
+extra rep2 medium tight high: 200 to do
+  50/200  21s
+  100/200  40s
+  150/200  58s
+  200/200  88s
+extra rep2 large loose low: 200 to do
+  50/200  36s
+  100/200  66s
+  150/200  97s
+  200/200  127s
+extra rep2 large loose high: 200 to do
+  50/200  29s
+  100/200  56s
+  150/200  83s
+  200/200  109s
+extra rep2 large tight low: 200 to do
+  50/200  37s
+  100/200  69s
+  150/200  101s
+  200/200  143s
+extra rep2 large tight high: 200 to do
+  50/200  28s
+  100/200  54s
+  150/200  83s
+  200/200  109s
+finished

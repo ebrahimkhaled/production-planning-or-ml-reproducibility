@@ -1,0 +1,9 @@
+Licence for results, tables, figures and documentation
+
+Copyright (c) 2026 Ebrahim Khaled Ebrahim
+
+Everything in this repository that is not code (see LICENSE) is licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0): the files in
+results/, tables/ and figures/, and the README and other documentation.
+
+Full text: https://creativecommons.org/licenses/by/4.0/legalcode

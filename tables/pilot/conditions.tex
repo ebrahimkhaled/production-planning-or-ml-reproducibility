@@ -1,0 +1,16 @@
+\begin{tabular}{lllrrrrrrrr}
+\toprule
+ & & & \multicolumn{2}{c}{Siloed gap} & \multicolumn{3}{c}{Random forest} & \multicolumn{3}{c}{Neural network}\\
+\cmidrule(lr){4-5}\cmidrule(lr){6-8}\cmidrule(lr){9-11}
+Tightness & Noise & Shift & Plan & Real & Raw inf. (\%) & Hybrid plan & Hybrid real & Raw inf. (\%) & Hybrid plan & Hybrid real\\
+\midrule
+Loose & Low & No & 11.6 (0.8) & 7.7 (0.7) & 63 (6) & 8.8 (0.7) & 7.5 (0.6) & 70 (6) & 8.9 (0.6) & 8.1 (0.5) \\
+Loose & Low & Yes & 10.6 (0.9) & 6.4 (0.7) & 100 (0) & 11.7 (1.0) & 10.0 (0.9) & 100 (0) & 47.9 (4.4) & 41.5 (3.7) \\
+Loose & High & No & 10.9 (0.8) & 1.2 (0.5) & 83 (5) & 10.0 (0.5) & 5.4 (0.5) & 75 (6) & 6.4 (0.4) & 4.2 (0.5) \\
+Loose & High & Yes & 10.2 (0.7) & 1.1 (0.5) & 100 (0) & 15.7 (1.0) & 6.7 (0.6) & 93 (3) & 10.7 (0.6) & 5.0 (0.4) \\
+Tight & Low & No & 29.4 (2.0) & 22.1 (1.7) & 77 (6) & 8.5 (0.4) & 7.2 (0.3) & 83 (5) & 7.3 (0.4) & 5.9 (0.3) \\
+Tight & Low & Yes & 18.4 (1.3) & 14.1 (1.1) & 100 (0) & 8.7 (0.4) & 8.0 (0.4) & 100 (0) & 35.1 (1.5) & 31.0 (1.3) \\
+Tight & High & No & 28.0 (1.7) & 7.0 (1.0) & 85 (5) & 8.9 (0.4) & 5.6 (0.5) & 95 (3) & 6.6 (0.3) & 3.9 (0.3) \\
+Tight & High & Yes & 16.9 (1.1) & 4.0 (0.9) & 100 (0) & 9.0 (0.4) & 5.8 (0.4) & 100 (0) & 8.4 (0.4) & 4.6 (0.5) \\
+\bottomrule
+\end{tabular}

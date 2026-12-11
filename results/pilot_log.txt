@@ -1,0 +1,56 @@
+labels rep0 small loose low: 0 to do
+labels rep0 small loose high: 0 to do
+labels rep0 small tight low: 0 to do
+labels rep0 small tight high: 0 to do
+labels rep0 medium loose low: 0 to do
+labels rep0 medium loose high: 0 to do
+labels rep0 medium tight low: 0 to do
+labels rep0 medium tight high: 0 to do
+labels rep0 large loose low: 200 to do
+  50/200  41s
+  100/200  79s
+  150/200  113s
+  200/200  154s
+labels rep0 large loose high: 200 to do
+  50/200  35s
+  100/200  68s
+  150/200  97s
+  200/200  127s
+labels rep0 large tight low: 200 to do
+  50/200  40s
+  100/200  68s
+  150/200  103s
+  200/200  143s
+labels rep0 large tight high: 200 to do
+  50/200  33s
+  100/200  61s
+  150/200  90s
+  200/200  124s
+test rep0 small loose low: 40 to do
+  40/40  4s
+test rep0 small loose high: 40 to do
+  40/40  5s
+test rep0 small tight low: 40 to do
+  40/40  6s
+test rep0 small tight high: 40 to do
+  40/40  5s
+test rep0 medium loose low: 40 to do
+  40/40  45s
+test rep0 medium loose high: 40 to do
+  40/40  33s
+test rep0 medium tight low: 40 to do
+  40/40  112s
+test rep0 medium tight high: 40 to do
+  40/40  97s
+test rep0 large loose low: 40 to do
+  40/40  89s
+test rep0 large loose high: 40 to do
+  40/40  89s
+test rep0 large tight low: 40 to do
+  40/40  110s
+test rep0 large tight high: 40 to do
+  40/40  97s
+ml rep0: 72 training jobs to do
+  50/72  37s
+  72/72  153s
+finished

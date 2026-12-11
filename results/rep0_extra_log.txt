@@ -1,0 +1,61 @@
+extra rep0 small loose low: 200 to do
+  50/200  9s
+  100/200  18s
+  150/200  25s
+  200/200  35s
+extra rep0 small loose high: 200 to do
+  50/200  9s
+  100/200  18s
+  150/200  25s
+  200/200  33s
+extra rep0 small tight low: 200 to do
+  50/200  11s
+  100/200  22s
+  150/200  32s
+  200/200  41s
+extra rep0 small tight high: 200 to do
+  50/200  10s
+  100/200  19s
+  150/200  27s
+  200/200  36s
+extra rep0 medium loose low: 200 to do
+  50/200  24s
+  100/200  51s
+  150/200  77s
+  200/200  105s
+extra rep0 medium loose high: 200 to do
+  50/200  23s
+  100/200  45s
+  150/200  62s
+  200/200  91s
+extra rep0 medium tight low: 200 to do
+  50/200  120s
+  100/200  226s
+  150/200  334s
+  200/200  449s
+extra rep0 medium tight high: 200 to do
+  50/200  70s
+  100/200  133s
+  150/200  198s
+  200/200  249s
+extra rep0 large loose low: 200 to do
+  50/200  110s
+  100/200  219s
+  150/200  322s
+  200/200  413s
+extra rep0 large loose high: 200 to do
+  50/200  76s
+  100/200  146s
+  150/200  214s
+  200/200  285s
+extra rep0 large tight low: 200 to do
+  50/200  97s
+  100/200  176s
+  150/200  252s
+  200/200  343s
+extra rep0 large tight high: 200 to do
+  50/200  79s
+  100/200  154s
+  150/200  224s
+  200/200  298s
+finished

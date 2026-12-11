@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+title: "Reproduction materials: Integrated Optimization, Siloed Planning or Machine Learning? A Factorial Simulation Study of Cost, Feasibility and Speed in Production Planning"
+type: software
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+repository-code: "https://github.com/ebrahimkhaled/production-planning-or-ml-reproducibility"
+authors:
+  - family-names: Ebrahim
+    given-names: Ebrahim Khaled
+    affiliation: "Department of Applied Statistics, Faculty of Business, Alexandria University"
+    orcid: "https://orcid.org/0009-0006-7839-8778"
+keywords:
+  - production planning
+  - capacitated lot sizing
+  - mixed-integer programming
+  - machine learning
+  - simulation

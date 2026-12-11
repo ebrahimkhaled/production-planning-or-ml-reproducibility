@@ -1,0 +1,18 @@
+labels rep0 small loose low: 0 to do
+labels rep0 small loose high: 0 to do
+labels rep0 small tight low: 0 to do
+labels rep0 small tight high: 0 to do
+labels rep0 medium loose low: 0 to do
+labels rep0 medium loose high: 0 to do
+labels rep0 medium tight low: 0 to do
+labels rep0 medium tight high: 0 to do
+labels rep0 large loose low: 0 to do
+labels rep0 large loose high: 2 to do
+  2/2  14s
+labels rep0 large tight low: 0 to do
+labels rep0 large tight high: 0 to do
+finished
+ml rep0: 72 training jobs to do
+  50/72  3075s
+  72/72  3614s
+finished
