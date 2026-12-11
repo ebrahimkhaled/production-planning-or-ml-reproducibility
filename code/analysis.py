@@ -6,7 +6,7 @@
 Estimand. In each cell of the design, the mean over test plants of the relative cost difference
 (a mean of ratios): gap = 100 * (cost of the plan / cost of the integrated plan - 1), where
   plan gap = cost of the plan on the forecast it was made for
-  real gap = cost when the plan meets the realised demand as it is (open loop)
+  real gap = cost when the plan meets the realized demand as it is (open loop)
 and the share of plans that break a limit.
 
 Standard errors. All test plants of one replicate share one trained learner, so plants are not
@@ -211,7 +211,7 @@ def tex_tables(test, df, labels, nmax, tab):
               " & \\multicolumn{3}{c}{Small ($4\\times6$)} & \\multicolumn{3}{c}{Medium ($10\\times12$)} & "
               "\\multicolumn{3}{c}{Large ($25\\times24$)}\\\\\n"
               "\\cmidrule(lr){2-4}\\cmidrule(lr){5-7}\\cmidrule(lr){8-10}\n"
-              "Decision maker & Inf. (\\%) & Gap (\\%) & Sec. & Inf. (\\%) & Gap (\\%) & Sec. & Inf. (\\%) & Gap (\\%) & Sec.",
+              "Decision maker & Inf. (\\%) & Plan gap & Sec. & Inf. (\\%) & Plan gap & Sec. & Inf. (\\%) & Plan gap & Sec.",
               rows, "lrrrrrrrrr")
 
     # Table: by tightness x noise x shift (pooled over size)
@@ -233,10 +233,10 @@ def tex_tables(test, df, labels, nmax, tab):
     write_tex(os.path.join(tab, "conditions.tex"),
               " & & & \\multicolumn{2}{c}{Siloed gap} & \\multicolumn{3}{c}{Random forest} & "
               "\\multicolumn{3}{c}{Neural network}\\\\\n\\cmidrule(lr){4-5}\\cmidrule(lr){6-8}\\cmidrule(lr){9-11}\n"
-              "Tightness & Noise & Shift & Plan & Real & Raw inf. (\\%) & Hybrid plan & Hybrid real & "
-              "Raw inf. (\\%) & Hybrid plan & Hybrid real", rows, "lllrrrrrrrr")
+              "Tightness & Noise & Shift & Plan & Realized & Raw inf. (\\%) & Hybrid plan & Hybrid realized & "
+              "Raw inf. (\\%) & Hybrid plan & Hybrid realized", rows, "lllrrrrrrrr")
 
-    # Table: realised cost above the perfect-information plan, by noise (no shift)
+    # Table: realized cost above the perfect-information plan, by noise (no shift)
     rows = []
     for pol, use in [("Integrated", "exact"), ("Integrated 1 s", "quick"), ("Siloed", "final"),
                      ("RF", "hybrid"), ("NN", "hybrid"), ("RF", "guided"), ("NN", "guided")]:
@@ -318,7 +318,7 @@ def fig_gap_by_size(df, nmax, figdir):
     ns = df[df["shift"] == False]
     series = [("Integrated 1 s", "quick"), ("Siloed", "final"), ("RF", "hybrid"), ("NN", "hybrid"),
               ("RF", "guided"), ("NN", "guided")]
-    fig, axes = plt.subplots(1, 2, figsize=(6.5, 2.6))
+    fig, axes = plt.subplots(1, 2, figsize=(4.9, 2.7))
     xs = np.arange(3)
     off = np.linspace(-0.25, 0.25, len(series))
     for ax, tight in zip(axes, ("loose", "tight")):
@@ -330,7 +330,7 @@ def fig_gap_by_size(df, nmax, figdir):
             if np.isnan(m).all():
                 continue
             if use == "quick" and m[-1] > 60:     # off the scale: mark it with an arrow instead
-                ax.annotate(f"1 s MILP: {m[-1]:.0f}%", xy=(2 + o, 0.99), xycoords=("data", "axes fraction"),
+                ax.annotate(f"1-second MILP: {m[-1]:.0f}%", xy=(2 + o, 0.99), xycoords=("data", "axes fraction"),
                             xytext=(2 + o - 0.3, 0.90), textcoords=("data", "axes fraction"),
                             ha="right", va="center", fontsize=7, color=COL[pol],
                             arrowprops=dict(arrowstyle="->", color=COL[pol], lw=0.9))
@@ -346,9 +346,9 @@ def fig_gap_by_size(df, nmax, figdir):
         ax.set_xlim(-0.5, 2.5)
         panel_label(ax, f"({'a' if tight == 'loose' else 'b'}) {tight.capitalize()} limits")
     axes[0].set_ylabel("Cost above integrated MILP (%)")
-    fig.legend(handles=[handle(p, u) for p, u in series], loc="lower center", ncol=6,
+    fig.legend(handles=[handle(p, u) for p, u in series], loc="lower center", ncol=3,
                bbox_to_anchor=(0.5, -0.02), handlelength=2.6)
-    fig.tight_layout(rect=(0, 0.07, 1, 1))
+    fig.tight_layout(rect=(0, 0.13, 1, 1))
     save(fig, figdir, "gap by size")
 
 
@@ -358,7 +358,7 @@ def fig_learning(df, figdir):
     ns = sorted(q.n_train.dropna().unique())
     if not ns:
         return
-    fig, axes = plt.subplots(1, 2, figsize=(6.5, 2.5))
+    fig, axes = plt.subplots(1, 2, figsize=(4.9, 2.7))
     for k in ("RF", "NN"):
         for shift in (False, True):
             d = q[(q.policy == k) & (q["shift"] == shift)]
@@ -375,14 +375,14 @@ def fig_learning(df, figdir):
     axes[0].set_ylabel("Raw plans breaking a limit (%)")
     axes[1].set_ylabel("Hybrid cost above MILP (%)")
     axes[0].set_ylim(0, 105); axes[1].set_ylim(bottom=0)
-    panel_label(axes[0], "(a) Feasibility of the raw prediction")
-    panel_label(axes[1], "(b) Cost of the hybrid plan")
+    panel_label(axes[0], "(a) Raw prediction")
+    panel_label(axes[1], "(b) Hybrid plan")
     hs = [Line2D([], [], color=COL["RF"], marker="^", label="RF, test like training"),
           Line2D([], [], color=COL["RF"], marker="^", ls=(0, (4, 2)), mfc=SURF, label="RF, shifted test"),
           Line2D([], [], color=COL["NN"], marker="D", label="NN, test like training"),
           Line2D([], [], color=COL["NN"], marker="D", ls=(0, (4, 2)), mfc=SURF, label="NN, shifted test")]
-    fig.legend(handles=hs, loc="lower center", ncol=4, bbox_to_anchor=(0.5, -0.02))
-    fig.tight_layout(rect=(0, 0.07, 1, 1))
+    fig.legend(handles=hs, loc="lower center", ncol=2, bbox_to_anchor=(0.5, -0.02))
+    fig.tight_layout(rect=(0, 0.13, 1, 1))
     save(fig, figdir, "learning curves")
 
 
@@ -390,8 +390,8 @@ def fig_time(df, nmax, figdir):
     """Seconds per decision by size (log scale), no shift."""
     ns = df[df["shift"] == False]
     series = [("Integrated", "exact"), ("Integrated 1 s", "quick"), ("Siloed", "final"),
-              ("RF", "guided"), ("NN", "guided"), ("RF", "hybrid"), ("NN", "hybrid"), ("NN", "raw")]
-    fig, ax = plt.subplots(figsize=(3.4, 2.6))
+              ("RF", "guided"), ("NN", "guided"), ("RF", "hybrid"), ("NN", "hybrid"), ("RF", "raw"), ("NN", "raw")]
+    fig, ax = plt.subplots(figsize=(3.0, 2.6))
     xs = np.arange(3)
     for pol, use in series:
         d = pick(ns, pol, use, nmax)
@@ -410,11 +410,11 @@ def fig_time(df, nmax, figdir):
 
 
 def fig_noise(df, nmax, figdir):
-    """Plan gap versus realised gap, low and high noise (no shift)."""
+    """Plan gap versus realized gap, low and high noise (no shift)."""
     ns = df[df["shift"] == False]
     pols = [("Integrated 1 s", "quick"), ("Siloed", "final"), ("RF", "hybrid"), ("NN", "hybrid"),
             ("RF", "repaired"), ("NN", "repaired")]
-    fig, axes = plt.subplots(1, 2, figsize=(6.5, 2.5), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(4.9, 2.6), sharey=True)
     ys = np.arange(len(pols))[::-1]
     for ax, noise in zip(axes, ("low", "high")):
         for y, (pol, use) in zip(ys, pols):
@@ -432,9 +432,10 @@ def fig_noise(df, nmax, figdir):
         ax.set_xlabel("Cost above integrated MILP (%)")
         panel_label(ax, f"({'a' if noise == 'low' else 'b'}) {noise.capitalize()} demand noise")
     hs = [Line2D([], [], color=INK2, marker="o", mfc=SURF, ls="", label="On the forecast (plan)"),
-          Line2D([], [], color=INK2, marker="o", ls="", label="On realised demand")]
+          Line2D([], [], color=INK2, marker="o", ls="", label="On realized demand")]
+    axes[1].tick_params(labelleft=False)
     fig.legend(handles=hs, loc="lower center", ncol=2, bbox_to_anchor=(0.5, -0.01))
-    fig.tight_layout(rect=(0, 0.07, 1, 1))
+    fig.tight_layout(rect=(0, 0.08, 1, 1))
     save(fig, figdir, "plan vs realised")
 
 
@@ -489,7 +490,7 @@ def m5_case(tab, figdir):
     write_tex(os.path.join(tab, "m5 case.tex"),
               " & \\multicolumn{4}{c}{Loose limits} & \\multicolumn{4}{c}{Tight limits}\\\\\n"
               "\\cmidrule(lr){2-5}\\cmidrule(lr){6-9}\n"
-              "Decision maker & Inf. (\\%) & Plan gap & Real gap & Sec. & Inf. (\\%) & Plan gap & Real gap & Sec.",
+              "Decision maker & Inf. (\\%) & Plan gap & Realized gap & Sec. & Inf. (\\%) & Plan gap & Realized gap & Sec.",
               rows, "lrrrrrrrr")
     for (pol, use, tight), q in d.groupby(["policy", "use", "tight"]):
         facts.setdefault(tight, {})[f"{pol}_{use}"] = {
@@ -501,7 +502,7 @@ def m5_case(tab, figdir):
 
     show = [("Siloed", "final"), ("RF", "repaired"), ("RF", "hybrid"), ("RF", "guided"),
             ("NN", "repaired"), ("NN", "hybrid"), ("NN", "guided")]
-    fig, axes = plt.subplots(1, 2, figsize=(6.5, 2.6), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(4.9, 2.7), sharey=True)
     for ax, tight in zip(axes, ("loose", "tight")):
         for j, (pol, use) in enumerate(show):
             v = d[(d.policy == pol) & (d.use == use) & (d.tight == tight)].real_gap.to_numpy(float)
@@ -516,8 +517,9 @@ def m5_case(tab, figdir):
         ax.axvline(0, color=INK2, lw=0.7)
         ax.set_yticks(range(len(show))[::-1], [LABEL[s] for s in show])
         ax.grid(True, axis="x"); ax.grid(False, axis="y")
-        ax.set_xlabel("Realised cost above integrated MILP (%)")
+        ax.set_xlabel("Realized cost above integrated MILP (%)")
         panel_label(ax, f"({'a' if tight == 'loose' else 'b'}) {tight.capitalize()} limits")
+    axes[1].tick_params(labelleft=False)
     fig.tight_layout()
     save(fig, figdir, "m5 case")
 
