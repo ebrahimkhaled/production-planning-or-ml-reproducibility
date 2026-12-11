@@ -9,7 +9,7 @@ Product-level learning. A plan for P products is learned one product at a time: 
 row per (past instance, product). The row describes the product (its demand path in units of its
 own mean, its costs and hours relative to the plant) and the plant around it (the load that all
 products put on capacity in each period, and the size of the warehouse and the budget relative
-to demand). All features are ratios, so they keep their meaning when demand grows. This gives the
+to demand). Apart from the log of the mean demand, all features are ratios, so most keep their meaning when demand grows. This gives the
 learner P times more rows than instances and is what a careful analyst would do; learning the
 whole plan as one long vector was tried in the pilot and was clearly worse.
 
