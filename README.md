@@ -2,8 +2,11 @@
 
 Code and simulation results for the paper **"Integrated Optimization, Siloed Planning or Machine
 Learning? A Factorial Simulation Study of Cost, Feasibility and Speed in Production Planning"** by
-Ebrahim Khaled Ebrahim (Department of Applied Statistics, Faculty of Business, Alexandria University;
-ORCID [0009-0006-7839-8778](https://orcid.org/0009-0006-7839-8778)).
+Ebrahim Khaled Ebrahim (ORCID [0009-0006-7839-8778](https://orcid.org/0009-0006-7839-8778)),
+Osama Abd El-Aziz Hussein ([0000-0002-6576-4912](https://orcid.org/0000-0002-6576-4912)),
+Somaia Mohamed Ali ([0009-0002-0940-8451](https://orcid.org/0009-0002-0940-8451)) and
+Ahmed El-Kotory ([0009-0000-1485-0768](https://orcid.org/0009-0000-1485-0768)),
+Department of Applied Statistics, Faculty of Business, Alexandria University.
 
 The study asks who should make a multi-product, multi-period production plan when demand is random
 and the plant has capacity, storage and budget limits:

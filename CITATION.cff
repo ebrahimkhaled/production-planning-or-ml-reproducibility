@@ -11,6 +11,18 @@ authors:
     given-names: Ebrahim Khaled
     affiliation: "Department of Applied Statistics, Faculty of Business, Alexandria University"
     orcid: "https://orcid.org/0009-0006-7839-8778"
+  - family-names: Hussein
+    given-names: Osama Abd El-Aziz
+    affiliation: "Department of Applied Statistics, Faculty of Business, Alexandria University"
+    orcid: "https://orcid.org/0000-0002-6576-4912"
+  - family-names: Ali
+    given-names: Somaia Mohamed
+    affiliation: "Department of Applied Statistics, Faculty of Business, Alexandria University"
+    orcid: "https://orcid.org/0009-0002-0940-8451"
+  - family-names: El-Kotory
+    given-names: Ahmed
+    affiliation: "Department of Applied Statistics, Faculty of Business, Alexandria University"
+    orcid: "https://orcid.org/0009-0000-1485-0768"
 keywords:
   - production planning
   - capacitated lot sizing
