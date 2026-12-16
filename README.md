@@ -1,7 +1,6 @@
-# Reproduction materials: Integrated optimization, siloed planning or machine learning?
+# Reproduction materials: Integrated optimization, siloed planning and machine learning in production planning
 
-Code and simulation results for the paper **"Integrated Optimization, Siloed Planning or Machine
-Learning? A Factorial Simulation Study of Cost, Feasibility and Speed in Production Planning"** by
+Code and simulation results for the paper **"Integrated optimization, siloed planning and machine learning in production planning: a factorial simulation study of cost, feasibility and speed"** by
 Ebrahim Khaled Ebrahim (ORCID [0009-0006-7839-8778](https://orcid.org/0009-0006-7839-8778)),
 Osama Abd El-Aziz Hussein ([0000-0002-6576-4912](https://orcid.org/0000-0002-6576-4912)),
 Somaia Mohamed Ali ([0009-0002-0940-8451](https://orcid.org/0009-0002-0940-8451)) and

@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use these materials, please cite them as below."
-title: "Reproduction materials: Integrated Optimization, Siloed Planning or Machine Learning? A Factorial Simulation Study of Cost, Feasibility and Speed in Production Planning"
+title: "Reproduction materials: Integrated optimization, siloed planning and machine learning in production planning: a factorial simulation study of cost, feasibility and speed"
 type: software
 version: 1.0.0
-date-released: 2026-12-11
+date-released: 2026-12-16
 license: MIT
 repository-code: "https://github.com/ebrahimkhaled/production-planning-or-ml-reproducibility"
 authors:
