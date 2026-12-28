@@ -331,7 +331,7 @@ def fig_gap_by_size(df, nmax, figdir):
                 continue
             if use == "quick" and m[-1] > 60:     # off the scale: mark it with an arrow instead
                 ax.annotate(f"1-second MILP: {m[-1]:.0f}%", xy=(2 + o, 0.99), xycoords=("data", "axes fraction"),
-                            xytext=(2 + o - 0.3, 0.90), textcoords=("data", "axes fraction"),
+                            xytext=(2 + o - 0.3, 0.97), textcoords=("data", "axes fraction"),
                             ha="right", va="center", fontsize=7, color=COL[pol],
                             arrowprops=dict(arrowstyle="->", color=COL[pol], lw=0.9))
                 m[-1] = np.nan

@@ -2,7 +2,6 @@
 
 Code and simulation results for the paper **"Integrated optimization, siloed planning and machine learning in production planning: a factorial simulation study of cost, feasibility and speed"** by
 Ebrahim Khaled Ebrahim (ORCID [0009-0006-7839-8778](https://orcid.org/0009-0006-7839-8778)),
-Osama Abd El-Aziz Hussein ([0000-0002-6576-4912](https://orcid.org/0000-0002-6576-4912)),
 Somaia Mohamed Ali ([0009-0002-0940-8451](https://orcid.org/0009-0002-0940-8451)) and
 Ahmed El-Kotory ([0009-0000-1485-0768](https://orcid.org/0009-0000-1485-0768)),
 Department of Applied Statistics, Faculty of Business, Alexandria University.
@@ -60,6 +59,7 @@ python code/simulate.py --pilot                 # pilot -> results/pilot/       
 python code/simulate.py --reps 0 1 2            # full study -> results/full/             (~10 h)
 python code/m5_case.py                          # case study -> results/m5/               (~1.2 h)
 python code/analysis.py                         # tables/ and figures/ from the results
+python code/text_numbers.py                     # numbers quoted only in the text -> tables/text numbers.txt
 ```
 
 `simulate.py` runs four stages in order (`labels`, `test`, `ml`, `extra`); one stage can be run alone

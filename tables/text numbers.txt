@@ -1,0 +1,27 @@
+Siloed plan gap, no shift, small / medium / large
+  loose: 8.7 / 14.3 / 12.7
+  tight: 13.5 / 30.5 / 42.7
+High noise, no shift: cost above the perfect-information plan | above the integrated plan, realized
+  Integrated exact: 26.4 | 0.0
+  Siloed final: 31.6 | 4.1
+  RF hybrid: 32.1 | 4.6
+  NN hybrid: 30.2 | 3.1
+  RF guided: 26.5 | 0.1
+  NN guided: 26.6 | 0.1
+  RF repaired: 44.0 | 14.1
+  NN repaired: 39.5 | 10.5
+Hybrid plan gap on large plants, no shift
+  RF: mean 9.6, share above 10%: 32.8%, max 27.0
+  NN: mean 4.4, share above 10%: 0.7%, max 15.0
+Integrated plan cost, shift / no shift
+  loose 1.23, tight 1.38, all 1.31
+Largest relative excess of raw plans over machine hours, median, no shift, 1,000 past plans
+  rule in the paper, RF: hours 49% / 59% / 58%; break a limit 100% / 100% / 100%; families 12
+  rule in the paper, NN: hours 50% / 50% / 39%; break a limit 100% / 100% / 100%; families 12
+  earlier rule, replicate 0, RF: hours 5% / 5% / 4%; break a limit 66% / 78% / 72%; families 11
+  earlier rule, replicate 0, NN: hours 7% / 6% / 6%; break a limit 77% / 83% / 85%; families 11
+1-second MILP on large plants, no shift: its cost / the cost of producing nothing
+  n = 1200, mean 0.87, range 0.81 to 0.91
+M5: realized cost of the integrated plan / its cost on the forecast
+  loose: mean 1.87 over 260 windows
+  tight: mean 1.90 over 260 windows
